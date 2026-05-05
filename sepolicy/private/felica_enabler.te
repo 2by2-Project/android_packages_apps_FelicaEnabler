@@ -1,0 +1,5 @@
+allow system_app felica_service:service_manager add;
+allow system_app nfc_felica_broker_service:service_manager find;
+
+allow platform_app felica_service:service_manager add;
+allow platform_app nfc_felica_broker_service:service_manager find;

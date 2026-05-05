@@ -1,0 +1,1 @@
+allow nfc nfc_felica_broker_service:service_manager add;

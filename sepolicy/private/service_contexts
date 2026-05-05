@@ -1,0 +1,2 @@
+felica                                    u:object_r:felica_service:s0
+nfc_felica_broker                         u:object_r:nfc_felica_broker_service:s0
